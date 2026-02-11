@@ -15,6 +15,8 @@ router.patch("/:workoutId", workoutController.updateOneWorkout);
 
 router.delete("/:workoutId", workoutController.deleteOneWorkout);
 
+module.exports = router;
+
 /**
  * @openapi
  * /api/v1/workouts:
@@ -59,5 +61,3 @@ router.delete("/:workoutId", workoutController.deleteOneWorkout);
  *                       type: string 
  *                       example: "Some error message"
  */
-
-module.exports = router;
